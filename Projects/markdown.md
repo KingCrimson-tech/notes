@@ -292,6 +292,7 @@ useEffect(() => {
 
 #### e) Rendering: `ReactMarkdown` + GFM + Prism
 
+{% raw %}
 ```jsx
 <ReactMarkdown
   remarkPlugins={[remarkGfm]}
@@ -311,6 +312,7 @@ useEffect(() => {
   {markdown}
 </ReactMarkdown>
 ```
+{% endraw %}
 
 What to remember:
 
