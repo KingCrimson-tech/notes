@@ -2,7 +2,7 @@
 title: My Notes
 ---
 
-# My Notes
+# Welcome
 
 A collection of write-ups and technical notes.
 
